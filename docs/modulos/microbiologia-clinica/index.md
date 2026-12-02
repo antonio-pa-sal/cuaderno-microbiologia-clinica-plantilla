@@ -61,7 +61,7 @@ Plantilla digital para documentar, interpretar y comunicar el trabajo práctico 
 | P12 | [Siembra por agotamiento en placa](practicas-generadas/P12_Siembra_por_agotamiento.md) | [ ] Pendiente |
 | P13 | [Estudio microbiológico de superficies y recuento](practicas-generadas/P13_Estudio_microbiologico_de_superficies_y_recuento.md) | [ ] Pendiente |
 | P14 | [Pruebas de catalasa y oxidasa](practicas-generadas/P14_Pruebas_de_catalasa_y_oxidasa.md) | [ ] Pendiente |
-| P15 | [Preparación o lectura de escala de McFarland](practicas-generadas/P15_Escala_de_McFarland.md) | [ ] Pendiente |
+| P15 | [Preparación de una escala de McFarland](practicas-generadas/P15_Escala_de_McFarland.md) | [ ] Pendiente |
 | P16 | [Estandarización de inóculos bacterianos](practicas-generadas/P16_Estandarizacion_de_inoculos_bacterianos.md) | [ ] Pendiente |
 | P17 | [Prueba KIA (Agar Hierro de Kligler)](practicas-generadas/P17_Prueba_KIA.md) | [ ] Pendiente |
 | P18 | [Antibiograma por difusión en disco](practicas-generadas/P18_Antibiograma_por_difusion_en_disco.md) | [ ] Pendiente |

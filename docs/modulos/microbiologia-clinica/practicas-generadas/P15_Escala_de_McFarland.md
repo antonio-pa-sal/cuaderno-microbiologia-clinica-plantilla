@@ -1,15 +1,14 @@
 ---
-title: "P15 — Preparación o lectura de escala de McFarland"
+title: "P15 — Preparación de una escala de McFarland"
 practice_id: "P15"
 unit: "UD4 — Bacteriología: técnicas de identificación y antibiogramas"
 learning_outcomes: "RA05 (CE05.b, CE05.f y CE05.h)"
 transversal_learning_outcome: "RA01"
 page_type: "Página de práctica y cuaderno digital del alumnado"
 student_completion: "Individual o por pareja, según la organización del grupo"
-reference_document: "P12_Escala de McFarland.pdf"
 ---
 
-# P15 — Preparación o lectura de escala de McFarland
+# P15 — Preparación de una escala de McFarland
 
 ## 1. Identificación de la práctica
 
@@ -17,13 +16,14 @@ reference_document: "P12_Escala de McFarland.pdf"
 
 | Elemento | Información |
 | --- | --- |
-| Código y título | P15 — Preparación o lectura de escala de McFarland |
+| Código y título | P15 — Preparación de una escala de McFarland |
 | Unidad didáctica | UD4 — Bacteriología: técnicas de identificación y antibiogramas |
 | Resultado de aprendizaje | RA05: aplicación de técnicas de identificación y estandarización de inóculos conforme al procedimiento establecido |
 | Criterios vinculados | CE05.b, CE05.f y CE05.h |
 | Resultado transversal | RA01: seguridad, higiene, organización, trazabilidad y gestión responsable de materiales y residuos |
-| Finalidad | Preparar, leer o analizar una escala de turbidez de McFarland como referencia aproximada para estandarizar suspensiones, según el método autorizado. |
-| Evidencia principal | Identificación de la escala o patrón, comparación o preparación trazable, registro de la lectura, límites y decisión sobre su uso. |
+| Modalidad prevista | Práctica real de preparación química de patrones en el laboratorio docente, bajo supervisión y autorización del profesorado. |
+| Finalidad | Preparar diez patrones de turbidez de McFarland mediante las disoluciones y volúmenes del procedimiento específico de esta ficha. |
+| Evidencia principal | Cálculos de preparación, diez tubos identificados, registro de volúmenes y descripción del gradiente de turbidez obtenido. |
 
 ### [ALUMNADO · RELLENABLE] Datos de realización
 
@@ -32,33 +32,33 @@ reference_document: "P12_Escala de McFarland.pdf"
 | Nombre y apellidos | [Escribe aquí] |
 | Grupo / pareja de trabajo | [Escribe aquí] |
 | Fecha de realización | [dd/mm/aaaa] |
-| Fecha de lectura o revisión | [dd/mm/aaaa] |
-| Rol desempeñado | [Preparación / lectura / comparación / registro / análisis] |
-| Itinerario de trabajo | [Preparación autorizada / lectura de patrón comercial / comparación visual / lectura instrumental / análisis de datos docentes] |
-| Código de escala, patrón o evidencia | [Escribe aquí, sin datos sensibles] |
+| Fecha de preparación | [dd/mm/aaaa] |
+| Rol desempeñado | [Cálculos / preparación de disoluciones / distribución en tubos / registro] |
+| Modalidad | Preparación real en el laboratorio docente |
+| Código del lote docente | [Escribe aquí, sin datos personales] |
 
 ---
 
 ## 2. Resumen
 
-En esta práctica prepararás, leerás o analizarás una escala de McFarland para comparar la turbidez de una suspensión y disponer de una referencia reproducible. Comprobarás la identificación, integridad, conservación y vigencia del patrón, homogeneizarás la suspensión cuando proceda y registrarás el método de comparación visual o instrumental. Describirás las diferencias observadas, las condiciones de iluminación y cualquier fuente de variabilidad. El resultado esperado es una lectura o preparación trazable, con una estimación prudente de la equivalencia y sus limitaciones. Incluirás fotografías autorizadas del patrón y la suspensión, indicarás si la actividad fue práctica o simulada y explicarás qué control debe realizarse antes de usar el inóculo en otra técnica.
+En esta práctica prepararás en el laboratorio docente diez patrones de turbidez a partir de cloruro de bario dihidratado y ácido sulfúrico diluido, siguiendo la tabla y los pasos indicados. Calcularás y prepararás las dos disoluciones, distribuirás sus volúmenes en diez tubos y registrarás el gradiente obtenido. Es una práctica real de preparación química: no prepararás ni medirás una suspensión bacteriana. La turbidez resultante es una referencia aproximada y no una concentración medida de microorganismos.
 
 ## 3. Finalidad y resultados esperados
 
 
-La escala de McFarland es una referencia de turbidez que permite comparar visualmente o mediante un procedimiento validado una suspensión microbiana con un patrón. La correspondencia entre turbidez y concentración celular es aproximada y depende del microorganismo, el medio, el estado del cultivo, el sistema de lectura y el método empleado. No debe entenderse como una medida universal ni exacta de células viables.
+La escala preparada en esta práctica es una serie de patrones de turbidez. La mezcla de las disoluciones genera una suspensión turbia cuya intensidad aumenta según la proporción indicada en la tabla. El patrón permite una comparación aproximada; no mide por sí solo células viables ni determina una concentración bacteriana exacta.
 
-La práctica puede consistir en preparar una escala de referencia cuando exista autorización expresa y reactivos adecuados, en leer un patrón comercial, en comparar una suspensión docente o en analizar resultados previamente obtenidos. En todos los itinerarios es esencial registrar el código de la escala, el valor o intervalo de referencia, el método de comparación y la incertidumbre de la decisión.
+La actividad se limita a preparar y describir los patrones químicos. No incluye cultivo, suspensión de *Escherichia coli*, estandarización de un inóculo ni lectura de un patrón comercial. No se miden densidades bacterianas ni se atribuyen concentraciones celulares a los tubos.
 
 Al finalizar, el alumnado deberá ser capaz de:
 
 - explicar para qué se utiliza una escala de turbidez en microbiología;
-- diferenciar la preparación de un patrón de su lectura y de la estandarización de un inóculo;
-- comprobar la identificación, conservación, vigencia y trazabilidad de la escala;
-- realizar o analizar una comparación conforme al [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/); y
-- comunicar si la suspensión se considera utilizable, requiere ajuste o no puede valorarse.
+- calcular las cantidades necesarias para preparar las dos disoluciones indicadas;
+- elaborar y etiquetar los diez patrones con los volúmenes de la tabla;
+- registrar las condiciones reales de preparación y las características observadas; y
+- explicar los límites de una escala de turbidez y aplicar las instrucciones de seguridad y residuos del centro.
 
-> **Límite de interpretación.** Una coincidencia visual con un patrón no confirma una concentración exacta, una densidad de células viables ni la pureza del cultivo. Para un uso crítico se requiere el método y la validación establecidos por el centro o por el fabricante.
+> **Límite de interpretación.** La práctica produce patrones de turbidez químicos. No demuestra una concentración bacteriana, viabilidad, pureza ni equivalencia exacta con una suspensión microbiana.
 
 ### [ALUMNADO · RELLENABLE] Objetivo personal
 
@@ -74,50 +74,48 @@ Completa antes de empezar:
 
 | Recurso | Uso previsto |
 | --- | --- |
-| Escala o patrón de McFarland comercial, certificado o docente | Referencia para lectura o comparación, preferentemente frente a preparaciones no validadas. |
-| Material de preparación autorizado | Solo cuando el [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) del centro permita preparar la escala y defina sus reactivos y controles. |
-| Suspensión o conjunto de datos docente | Material de comparación o análisis según la modalidad asignada. |
-| Tubos, soporte, agitador o lector autorizado | Manipulación y lectura conforme al [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) o a la instrucción del fabricante. |
-| EPI, FDS, desinfección y sistema de residuos | Protección, consulta de peligros y cierre seguro de la actividad. |
+| Reactivos | Cloruro de bario dihidratado, ácido sulfúrico de concentración inicial conocida y agua destilada. El profesorado comprobará identidad, concentración, cantidad y estado antes de la sesión. |
+| Material | Diez tubos de ensayo de 15 mL con cierre hermético, gradilla, vasos de precipitados, varilla de vidrio y vidrios de reloj. |
+| Equipos | Balanza, agitador magnético, vórtex, micropipeta y puntas compatibles con los volúmenes de la tabla. |
+| Protección y gestión | EPI y medios de emergencia indicados por las FDS y la evaluación de riesgos; recipientes y ruta autorizada para los residuos químicos. |
 
 ### Condiciones de seguridad
 
-- La preparación propia de patrones solo se realizará con autorización expresa, reactivos identificados y [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) vigente. Se priorizará un patrón comercial o material docente validado cuando esté disponible.
-- Los reactivos históricos de referencia no se convertirán automáticamente en receta operativa. No se manipularán ácidos, sales de bario u otras sustancias sin FDS, supervisión y procedimiento local.
-- Las suspensiones microbianas solo podrán ser cultivos docentes autorizados, preparados seguros o datos simulados. No se emplearán muestras clínicas ni ambientales desconocidas.
-- Se prevendrán salpicaduras, aerosoles, roturas de tubos, contaminación cruzada y exposición química mediante EPI y organización del puesto.
-- No se abrirán, agitarán, desecharán ni reutilizarán materiales fuera de la indicación recibida. Las rutas de residuos químicos y biológicos se mantendrán diferenciadas.
+- Esta práctica está prevista como preparación real. Antes de empezar, el profesorado confirmará la disponibilidad del ácido sulfúrico y del cloruro de bario dihidratado exactos, sus concentraciones, FDS vigentes, evaluación de riesgos, EPI, supervisión y ruta de residuos químicos.
+- Si falta un reactivo, no coincide la forma química o no se han confirmado las medidas locales, no se inicia la preparación ni se sustituye ningún producto por decisión del alumnado.
+- El ácido sulfúrico concentrado puede causar quemaduras y el cloruro de bario dihidratado presenta toxicidad aguda. Se aplicarán únicamente las advertencias y medidas de las FDS de los envases y concentraciones reales.
+- La dilución del ácido se realizará bajo supervisión, incorporando lentamente el ácido al agua y siguiendo la FDS del producto y el procedimiento local. No se manipularán reactivos fuera de las instrucciones del profesorado.
+- La solución y los tubos con bario se recogerán mediante la ruta química indicada por el centro; no se verterán al desagüe ni se clasificarán como residuos urbanos, punzocortantes o biológicos por defecto.
+- Se evitarán salpicaduras, inhalación de polvo, roturas y contacto con piel u ojos. Se usarán los EPI y medios de emergencia concretos definidos por la evaluación de riesgos y las FDS.
 
-> **Alternativa segura.** Si no se autorizan reactivos o suspensiones, se trabajará con una escala comercial cerrada, imágenes, resultados docentes, simulación o lectura instrumental previamente registrada. Declara la modalidad real; comparar una fotografía no equivale a preparar ni a leer directamente un patrón.
+> **Condición de inicio.** La actividad real solo se ejecutará cuando el profesorado haya confirmado todos los reactivos, equipos, controles de seguridad y residuos. Si la condición no se cumple, la sesión queda pendiente de autorización docente; esta ficha no convierte una alternativa en ejecución real.
 
 ### [ALUMNADO · RELLENABLE] Comprobación previa
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| Conozco el itinerario autorizado de esta sesión | [ ] | [Escribe aquí] |
-| La escala o patrón está identificado y vigente | [ ] | [Escribe aquí] |
-| Si procede, conozco la FDS y el [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) de los reactivos | [ ] | [Escribe aquí] |
-| El material de comparación o suspensión está autorizado | [ ] | [Escribe aquí] |
-| Sé qué criterio permite aceptar, ajustar o rechazar la lectura | [ ] | [Escribe aquí] |
+| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | [ ] | [Escribe aquí] |
+| Se consultaron las FDS de los productos utilizados | [ ] | [Escribe aquí] |
+| Se comunicaron EPI, supervisión y medios de emergencia | [ ] | [Escribe aquí] |
+| Se confirmó la ruta de residuos químicos antes de empezar | [ ] | [Escribe aquí] |
+| Están disponibles diez tubos de 15 mL y el material/equipo requerido | [ ] | [Escribe aquí] |
 
 ---
 
 ## 5. Fundamento técnico
 
 
-Una escala de McFarland representa distintos niveles de turbidez preparados o certificados para ser utilizados como referencia. La comparación puede hacerse visualmente bajo condiciones constantes o con un sistema instrumental validado. El resultado debe expresar el nivel o intervalo de referencia que mejor se ajusta y la condición de lectura empleada.
+La reacción entre las disoluciones de cloruro de bario dihidratado y ácido sulfúrico produce sulfato de bario en suspensión. La proporción de las dos disoluciones cambia de un tubo a otro y genera el gradiente de turbidez de la escala.
 
-La relación entre turbidez y concentración bacteriana no es fija para todos los microorganismos ni para todas las suspensiones. El tamaño celular, la agregación, el pigmento, el medio, la edad del cultivo y la iluminación pueden modificar la apariencia. Por esa razón, la escala orienta la estandarización, pero no sustituye a una calibración específica ni determina por sí sola las unidades formadoras de colonia.
+La serie consta de diez niveles, desde 0,5 hasta 9, con un volumen final de 10 mL por tubo. Esta práctica no emplea bacterias ni determina concentraciones celulares.
 
-Si se prepara una escala, cada patrón debe quedar asociado a una composición, volumen, código, fecha, responsable, condición de almacenamiento y criterio de aceptación definidos por el [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/). Si se lee una escala comercial, deben anotarse fabricante, lote, fecha de caducidad, integridad y método de lectura. Cualquier patrón turbio, precipitado, alterado o sin trazabilidad debe quedar como no utilizable o pendiente de revisión.
-
-El documento histórico de referencia ayuda a comprender el principio de la escala y presenta una preparación química concreta, pero no sustituye al [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) actual, la FDS, la validación del centro ni las indicaciones del fabricante.
+Se preparan 110 mL de ácido sulfúrico al 1 % (p/v) a partir de la concentración disponible y 6 mL de cloruro de bario dihidratado al 1,175 % (p/v). La concentración inicial del ácido se comprobará en la etiqueta y la FDS; el cálculo y la dilución se revisarán con el profesorado antes de preparar la solución.
 
 ### [ALUMNADO · RELLENABLE] Predicción razonada
 
-Antes de realizar o revisar la actividad, responde:
+Antes de comenzar, responde:
 
-> ¿Qué factores podrían hacer que dos suspensiones con turbidez parecida no contengan la misma concentración de células viables? Indica cómo registrarías esa limitación.
+> ¿Por qué la turbidez de esta escala no representa una medida de células viables? Explica qué material se mezcla y qué producto observado genera el gradiente.
 
 [Escribe aquí]
 
@@ -127,36 +125,48 @@ Antes de realizar o revisar la actividad, responde:
 
 ### Flujo general
 
-1. Confirmar el itinerario, la autorización, los EPI, la FDS, el [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) y las rutas de residuos.
-2. Identificar la escala o patrón, su valor o intervalo, fabricante o preparación, lote, fecha y estado.
-3. Verificar el material de comparación: suspensión docente, tubo preparado, imagen, lectura instrumental o datos.
-4. Preparar el patrón solo si el [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) lo permite; en caso contrario, utilizar la escala comercial o docente indicada.
-5. Realizar la comparación o lectura en las condiciones autorizadas y registrar el resultado, el intervalo y la incertidumbre.
-6. Decidir si la referencia es válida y si la suspensión puede utilizarse para el propósito docente previsto.
-7. Registrar incidencias, necesidad de ajuste, propuesta de repetición y gestión de residuos.
+1. El profesorado confirma reactivos exactos, concentraciones, FDS, evaluación de riesgos, EPI, supervisión y gestión química de residuos.
+2. El alumnado calcula las disoluciones y registra los datos de partida; el profesorado revisa los cálculos antes de manipular los reactivos.
+3. Se preparan las disoluciones y se distribuyen los volúmenes de la tabla en diez tubos identificados.
+4. Se cierra y homogeneiza cada tubo según la instrucción del profesorado; se observa y registra el gradiente de turbidez.
+5. Se etiquetan y documentan los patrones, se registran incidencias y se gestiona todo el material por la ruta indicada por el centro.
 
 ### Procedimiento específico
 
-**[PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/) de referencia:** [EUCAST, metodología de difusión en disco y control de calidad](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/)
+El procedimiento específico de esta práctica comprende diez niveles y diez tubos identificados, con volúmenes finales de 10 mL por tubo.
 
-1. Confirma patrón comercial o preparación autorizada, diluyente, tubos, lector, FDS y [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/); prioriza material validado.
-2. Verifica código, lote, caducidad, integridad y homogeneidad del patrón antes de compararlo.
-3. Homogeneiza suavemente suspensión o patrón con agitador autorizado; evita espuma y aerosoles.
-4. Compara turbidez visual o instrumentalmente con fondo y escala constantes; registra método y condiciones.
-5. Ajusta solo con diluyente o suspensión autorizados y documenta cada modificación.
-6. Revisa control y aceptación; declara no utilizable cualquier patrón precipitado o sin trazabilidad.
-7. Limpia cubetas o tubos y gestiona residuos; archiva lote, lectura, ajuste y responsable.
+1. Comprueba con el profesorado la identidad, concentración, cantidad y FDS de cada reactivo; prepara EPI y recipientes de residuos indicados por el centro.
+2. Calcula y prepara 110 mL de ácido sulfúrico al 1 % (p/v) desde la solución disponible; usa la base de concentración y densidad cuando corresponda, y añade el ácido al agua bajo supervisión.
+3. Calcula y prepara 6 mL de cloruro de bario dihidratado al 1,175 % (p/v), equivalentes a 0,0705 g; registra masa y volumen final.
+4. Identifica diez tubos de 15 mL con los niveles 0,5 y 1–9; colócalos en la gradilla y comprueba su correspondencia con la tabla.
+5. Distribuye en cada tubo los volúmenes de cloruro de bario y ácido sulfúrico indicados; verifica que cada mezcla suma 10 mL.
+6. Cierra los tubos y homogeneiza cada uno con el vórtex si así lo indica el profesorado; evita salpicaduras y aerosoles.
+7. Observa el gradiente, etiqueta el lote con código y fecha, registra las incidencias y entrega los residuos a la ruta química autorizada.
+
+| Nivel McFarland | Cloruro de bario dihidratado al 1,175 % (p/v) | Ácido sulfúrico al 1 % (p/v) |
+| --- | ---: | ---: |
+| 0,5 | 0,05 mL | 9,95 mL |
+| 1 | 0,1 mL | 9,9 mL |
+| 2 | 0,2 mL | 9,8 mL |
+| 3 | 0,3 mL | 9,7 mL |
+| 4 | 0,4 mL | 9,6 mL |
+| 5 | 0,5 mL | 9,5 mL |
+| 6 | 0,6 mL | 9,4 mL |
+| 7 | 0,7 mL | 9,3 mL |
+| 8 | 0,8 mL | 9,2 mL |
+| 9 | 0,9 mL | 9,1 mL |
+
+Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario y 95,45 mL de la disolución de ácido sulfúrico; cada tubo debe contener 10 mL.
 
 ### Criterios de calidad del registro
 
 | Aspecto | Criterio verificable |
 | --- | --- |
-| Itinerario | Se diferencia preparación, lectura, comparación y análisis de datos. |
-| Trazabilidad | Se identifica la escala o patrón, el material, el método, la fecha y el responsable. |
-| Integridad | Se registra el estado del patrón y cualquier turbidez, precipitado, etiqueta dañada o desviación. |
-| Lectura | Se anota la condición visual o instrumental y el intervalo de referencia, sin inventar precisión. |
-| Decisión | Se indica aceptar, ajustar, rechazar o no valorar, con justificación. |
-| Seguridad | Se documentan FDS, EPI, incidencias y rutas diferenciadas de residuos. |
+| Cálculos | Las concentraciones y volúmenes finales coinciden con el procedimiento y usan datos reales de las etiquetas. |
+| Composición | Cada tubo contiene los volúmenes de la fila correspondiente y suma 10 mL. |
+| Identificación | Los diez tubos se identifican con su nivel, fecha y código de lote. |
+| Gradiente | Se registra la turbidez observada sin atribuir densidades bacterianas no medidas. |
+| Seguridad y residuos | Se documentan FDS, EPI, supervisión, incidencias y ruta química autorizada. |
 
 ---
 
@@ -168,86 +178,102 @@ Antes de realizar o revisar la actividad, responde:
 
 | Elemento | Registro del alumnado |
 | --- | --- |
-| Pregunta o finalidad de la actividad | [Escribe aquí] |
-| Itinerario seleccionado | [Preparación / lectura comercial / comparación visual / instrumental / datos docentes] |
-| Valor o intervalo de la escala | [Escribe aquí] |
-| Fabricante, certificado o referencia docente | [Escribe aquí] |
-| Lote, código y fecha de caducidad o preparación | [Escribe aquí] |
-| Estado de integridad y conservación | [Escribe aquí] |
-| Material o suspensión que se compara | [Escribe aquí] |
-| Criterio de aceptación comunicado | [Escribe aquí] |
+| Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
+| Código del lote docente | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
+| Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
+| Fecha de preparación | [dd/mm/aaaa] |
+| Profesorado responsable de autorizar la preparación | [Escribe aquí] |
+| Material biológico utilizado | No se utiliza en esta práctica. |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
-> Indica el peligro químico, biológico o de trazabilidad más relevante de esta actividad y la medida concreta que empleaste o que se habría empleado para controlarlo.
+> Nombra un riesgo químico de los reactivos y la medida de control indicada por el profesorado en las FDS y la evaluación de riesgos.
 
 [Escribe aquí]
 
 ---
 
-## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
+## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ### 8.1 Verificación previa
 
-Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No aplica» cuando corresponda. Para cada residuo, selecciona uno de los tres tipos indicados; confirma su gestión según las instrucciones del centro.
+Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» cuando corresponda. Para los residuos químicos con bario o ácido, sigue la ruta química definida por el centro; no los asignes a otra categoría por defecto.
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental |  |
+| Equipos |  |
+| Reactivos/materiales |  |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+|  |  |
 
-## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
+**Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
+
+## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ### 9.1 Registro de observaciones y cálculos
 
-Registra los datos de tu actividad e indica si proceden de ejecución propia, demostración, simulación o material documental. Escribe «No aplica» en cálculos o equipos cuando corresponda; no inventes datos que no estén disponibles.
+Registra los datos de la preparación real realizada. Escribe «No aplica» en configuración de equipos cuando corresponda; no inventes datos que no estén disponibles.
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) |  |
+| Configuración de equipos (si procede) |  |
+| Características del producto o resultado final |  |
 
 ## 10. Evidencias visuales
 
 ### [ALUMNADO · RELLENABLE]
 
-Incluye imágenes propias solo si su captura está autorizada. Si proceden del centro, de una simulación o de material de referencia, indícalo expresamente. Evita mostrar rostros, datos personales, códigos sensibles o información de reactivos que el centro no autorice.
+Incluye fotografías propias de la sesión real solo si el profesorado autoriza su captura. No incluyas rostros ni datos personales. No generes imágenes para representar etapas que no hayas realizado.
 
-### Imagen 1 — Preparación y trazabilidad
+### Imagen 1 — Puesto y reactivos identificados
 
-![Preparación y trazabilidad](../assets/P15/preparacion_y_trazabilidad_01.jpg)
+**Archivo previsto:** `../assets/P15/reactivos_y_puesto_preparado_01.jpg`
 
-> **Indicaciones:** Puede mostrar la escala cerrada, el puesto preparado o un esquema de niveles, sin etiquetas sensibles.
+![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto_preparado_01.jpg)
 
-- Pie de foto técnico: [Escribe aquí]
-- Autoría y procedencia: [Propia / docente / simulación / material de referencia]
-- Qué demuestra: [Escribe aquí]
+- Pie de foto técnico: [Describe los reactivos identificados y el material dispuesto, sin mostrar manipulación no autorizada]
+- Autoría y procedencia: [Propia, autorizada]
 
-### Imagen 2 — Preparación o comparación
+### Imagen 2 — Preparación de la disolución de ácido sulfúrico
 
-![Preparación o comparación](../assets/P15/preparacion_o_comparacion_02.jpg)
+**Archivo previsto:** `../assets/P15/disolucion_acido_sulfurico_02.jpg`
 
-> **Indicaciones:** Puede mostrar una preparación autorizada, la disposición para comparar o una demostración docente.
+![Preparación supervisada de la disolución de ácido sulfúrico](../assets/P15/disolucion_acido_sulfurico_02.jpg)
 
-- Pie de foto técnico: [Escribe aquí]
-- Autoría y procedencia: [Propia / docente / simulación / material de referencia]
-- Qué demuestra: [Escribe aquí]
+- Pie de foto técnico: [Describe la etapa realizada y la supervisión recibida]
+- Autoría y procedencia: [Propia, autorizada]
 
-### Imagen 3 — Lectura o resultado
+### Imagen 3 — Preparación de la disolución de cloruro de bario
 
-![Lectura o resultado](../assets/P15/lectura_o_resultado_03.jpg)
+**Archivo previsto:** `../assets/P15/disolucion_cloruro_bario_03.jpg`
 
-> **Indicaciones:** Debe permitir reconocer la comparación, el patrón elegido o la lectura instrumental sin atribuir una precisión que el método no proporciona.
+![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/disolucion_cloruro_bario_03.jpg)
 
-- Pie de foto técnico: [Escribe aquí]
-- Autoría y procedencia: [Propia / docente / simulación / material de referencia]
-- Qué demuestra y qué no permite concluir: [Escribe aquí]
+- Pie de foto técnico: [Describe la preparación realizada y el material utilizado]
+- Autoría y procedencia: [Propia, autorizada]
+
+### Imagen 4 — Distribución de las disoluciones en los tubos
+
+**Archivo previsto:** `../assets/P15/distribucion_en_tubos_04.jpg`
+
+![Distribución de volúmenes en los diez tubos](../assets/P15/distribucion_en_tubos_04.jpg)
+
+- Pie de foto técnico: [Describe la fase y los niveles preparados]
+- Autoría y procedencia: [Propia, autorizada]
+
+### Imagen 5 — Serie final de patrones
+
+**Archivo previsto:** `../assets/P15/serie_final_patrones_mcfarland_05.jpg`
+
+![Serie final de diez patrones de turbidez](../assets/P15/serie_final_patrones_mcfarland_05.jpg)
+
+- Pie de foto técnico: [Describe el orden, la identificación y el gradiente observado]
+- Autoría y procedencia: [Propia, autorizada]
 
 ---
 
@@ -267,14 +293,14 @@ Incluye imágenes propias solo si su captura está autorizada. Si proceden del c
 
 Redacta una interpretación breve y fundamentada:
 
-1. Identifica el patrón o intervalo que se observó y describe el método de lectura.
-2. Explica si la escala y los controles permiten considerar válida la comparación.
-3. Relaciona el nivel de turbidez con la finalidad de estandarización sin presentarlo como concentración exacta de células viables.
-4. Indica qué comprobación adicional sería necesaria para validar el uso del inóculo en una técnica posterior.
+1. Compara el gradiente de turbidez observado con el orden previsto en la tabla.
+2. Indica si las etiquetas y los volúmenes registrados permiten relacionar cada tubo con su nivel.
+3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
+4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
 
 [Escribe aquí]
 
-> **Recordatorio.** La escala orienta una comparación de turbidez. No confirma por sí sola pureza, viabilidad, número exacto de microorganismos ni adecuación para cualquier técnica.
+> **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 
 ---
 
@@ -282,7 +308,7 @@ Redacta una interpretación breve y fundamentada:
 
 ### [ALUMNADO · RELLENABLE]
 
-> Redacta una conclusión de 4–6 líneas. Debe diferenciar entre: (a) la modalidad realmente desarrollada; (b) la validez y el resultado de la lectura o preparación; y (c) la condición o limitación que debe mantenerse antes de utilizar la suspensión.
+> Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
 
 [Escribe aquí]
 
@@ -292,19 +318,19 @@ Redacta una interpretación breve y fundamentada:
 
 ### [ALUMNADO · RELLENABLE]
 
-1. **Procedimiento.** ¿Qué comprobación de identificación, integridad, conservación o vigencia es más importante antes de utilizar una escala de McFarland? Justifica tu respuesta.
+1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
 
    [Respuesta]
 
-2. **Interpretación.** ¿Por qué la turbidez no equivale automáticamente a una concentración exacta de células viables? Menciona al menos dos factores que puedan alterar la comparación.
+2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
 
    [Respuesta]
 
-3. **Conclusiones.** ¿Qué puedes afirmar cuando una suspensión coincide aproximadamente con un patrón y qué no puedes afirmar sin una validación adicional?
+3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
 
    [Respuesta]
 
-4. **Aprendizaje y transferencia.** ¿Cómo aplicarías la trazabilidad, los controles y la comunicación de incertidumbre al preparar un inóculo para una prueba bioquímica o un antibiograma?
+4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
 
    [Respuesta]
 
@@ -319,11 +345,13 @@ Redacta una interpretación breve y fundamentada:
 | Código de práctica | P15 |
 | Fecha de entrega | [dd/mm/aaaa] |
 | Enlace o ubicación de las evidencias | [Escribe aquí] |
-| Itinerario declarado | [Escribe aquí] |
-| [PNT](https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/), FDS, fabricante o recurso docente consultado | [Escribe aquí] |
-| Escala/patrón, lote, fecha y estado | [Escribe aquí] |
-| Decisión de uso o necesidad de revisión | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
+| Procedimiento aplicado | Procedimiento específico de P15 |
+| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
+| Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
+| Cálculos y fecha de preparación | [Escribe aquí] |
+| Código del lote y niveles preparados | [Escribe aquí] |
+| Incidencias y decisión sobre el producto | [Escribe aquí] |
+| Ruta química de residuos indicada por el centro | [Escribe aquí] |
 | Autoevaluación | [Logrado / en proceso / necesito revisión] |
 
 ---
